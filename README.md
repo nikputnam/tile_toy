@@ -8,7 +8,7 @@ It is a companion to PatternTrove and the LayerGroups package. Those generate ra
 patterns from curves that start and end on the domain's boundary. Here the curves join
 points, inside the domain or on its boundary, and are drawn rather than generated.
 
-**Try it: https://nikputnam.github.io/tile_toy/**
+**Try it: https://nikputnam.com/tile_toy/**
 
 To run it locally:
 
