@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="tile_toy">
+<meta name="theme-color" content="#ffffff">
+<title>tile_toy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <span class="brand">tile_toy</span>
+
+  <label class="field">Symmetry
+    <select id="symmetry"></select>
+  </label>
+
+  <!-- On a narrow screen the two .more blocks fold away behind the menu button. -->
+  <div class="more">
+    <label class="field lattice" id="angleField">Angle
+      <input type="range" id="angle" min="35" max="145" step="1">
+      <output id="angleOut"></output>
+    </label>
+    <label class="field lattice" id="aspectField">Aspect
+      <input type="range" id="aspect" min="0.4" max="2.5" step="0.01">
+      <output id="aspectOut"></output>
+    </label>
+    <span class="spacer"></span>
+    <label class="check"><input type="checkbox" id="showDomains" checked> Domains</label>
+    <label class="check"><input type="checkbox" id="showMarks" checked> Symmetry marks</label>
+    <label class="check"><input type="checkbox" id="showPoints" checked> Points</label>
+  </div>
+
+  <span class="group history">
+    <button id="undo" title="Undo (Cmd/Ctrl+Z)">Undo</button>
+    <button id="redo" title="Redo (Shift+Cmd/Ctrl+Z)">Redo</button>
+    <button id="menu" title="More" aria-label="More" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </span>
+
+  <div class="more">
+    <span class="group files">
+      <select id="examples" title="Open an example"><option value="">Examples…</option></select>
+      <button id="clear" title="Remove every point and link">Clear</button>
+      <button id="open">Open…</button>
+      <button id="save">Save</button>
+      <button id="svg">SVG</button>
+      <button id="png">PNG</button>
+    </span>
+  </div>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+</header>
+
+<main>
+  <nav id="tools">
+    <button data-tool="draw" title="Draw: place points and link them (D)">
+      <svg viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="6" r="2.4"/><path d="M6.8 16.4 17.2 7.6" fill="none" stroke-width="1.8"/></svg>
+      <span>Draw</span>
+    </button>
+    <button data-tool="edit" title="Edit: move points, bend links (V)">
+      <svg viewBox="0 0 24 24"><path d="M6 3l12 9-5.2 1 3 6-2.2 1-3-6L6 18z"/></svg>
+      <span>Edit</span>
+    </button>
+    <hr>
+    <button id="fit" title="Fit the view (0)">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke-width="1.8"/></svg>
+      <span>Fit</span>
+    </button>
+    <button id="sheet" title="Tiles and colouring" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.300-1-1.500-1-2.600 0-.9.7-1.600 1.700-1.600H17a4 4 0 0 0 4-4c0-4.400-4-8-9-8z" fill="none" stroke-width="1.8"/><circle cx="8" cy="11" r="1.3"/><circle cx="11.500" cy="7.500" r="1.3"/><circle cx="16" cy="9" r="1.3"/></svg>
+      <span>Colours</span>
+    </button>
+  </nav>
+
+  <div id="stage">
+    <canvas id="canvas"></canvas>
+    <div id="hint"></div>
+    <div id="inspector" hidden></div>
+  </div>
+
+  <aside id="side">
+    <section>
+      <h2>Tiles</h2>
+      <div id="tiles"></div>
+    </section>
+    <section>
+      <h2>Colouring</h2>
+      <div class="seg" id="mode">
+        <button data-two="0" title="Use as many colours as it takes for neighbours to differ">Enough colours</button>
+        <button data-two="1" title="Use two colours even where that makes neighbours match">Two colours</button>
+      </div>
+      <div id="options"></div>
+    </section>
+    <section>
+      <h2>Colours</h2>
+      <div id="palette"></div>
+      <div class="row">
+        <label class="field">Line <input type="color" id="strokeColour"></label>
+        <label class="field">Width <input type="range" id="strokeWidth" min="0" max="8" step="0.25"></label>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

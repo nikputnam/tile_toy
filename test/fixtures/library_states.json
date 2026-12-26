@@ -1,0 +1,698 @@
+[
+ {
+  "symmetry": "p1",
+  "flags": 0,
+  "state": "p1",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p1",
+  "flags": 1,
+  "state": "p1/p1",
+  "flippedSides": 10,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p1",
+  "flags": 2,
+  "state": "p1/p1",
+  "flippedSides": 5,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p1",
+  "flags": 3,
+  "state": "p1/p1",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 0,
+  "state": "p2",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 1,
+  "state": "p2/p2",
+  "flippedSides": 4,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 2,
+  "state": "p2/p2",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 3,
+  "state": "p2/p2",
+  "flippedSides": 5,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 4,
+  "state": "p2/p1",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 5,
+  "state": "p2/p2",
+  "flippedSides": 3,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 6,
+  "state": "p2/p2",
+  "flippedSides": 6,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p2",
+  "flags": 7,
+  "state": "p2/p2",
+  "flippedSides": 2,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pm",
+  "flags": 0,
+  "state": "pm",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pm",
+  "flags": 1,
+  "state": "pm/pm",
+  "flippedSides": 10,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pm",
+  "flags": 2,
+  "state": "pm/pm (a)",
+  "flippedSides": 1,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pm",
+  "flags": 3,
+  "state": "pm/cm",
+  "flippedSides": 11,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pm",
+  "flags": 4,
+  "state": "pm/p1",
+  "flippedSides": 5,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pm",
+  "flags": 5,
+  "state": "pm/pg",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pm",
+  "flags": 6,
+  "state": "pm/pm (a)",
+  "flippedSides": 4,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pm",
+  "flags": 7,
+  "state": "pm/cm",
+  "flippedSides": 14,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pg",
+  "flags": 0,
+  "state": "pg",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pg",
+  "flags": 2,
+  "state": "pg/pg",
+  "flippedSides": 5,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pg",
+  "flags": 4,
+  "state": "pg/p1",
+  "flippedSides": 10,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pg",
+  "flags": 6,
+  "state": "pg/pg",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cm",
+  "flags": 0,
+  "state": "cm",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cm",
+  "flags": 3,
+  "state": "cm/pm",
+  "flippedSides": 3,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cm",
+  "flags": 4,
+  "state": "cm/p1",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "cm",
+  "flags": 7,
+  "state": "cm/pg",
+  "flippedSides": 4,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 0,
+  "state": "pmm",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 1,
+  "state": "pmm/pmm",
+  "flippedSides": 8,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 2,
+  "state": "pmm/pmm",
+  "flippedSides": 1,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 3,
+  "state": "pmm/cmm",
+  "flippedSides": 9,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 4,
+  "state": "pmm/pm",
+  "flippedSides": 5,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 5,
+  "state": "pmm/pmg",
+  "flippedSides": 13,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 6,
+  "state": "pmm/pmm",
+  "flippedSides": 4,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 7,
+  "state": "pmm/cmm",
+  "flippedSides": 12,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 8,
+  "state": "pmm/pm",
+  "flippedSides": 10,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 9,
+  "state": "pmm/pmm",
+  "flippedSides": 2,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 10,
+  "state": "pmm/pmg",
+  "flippedSides": 11,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 11,
+  "state": "pmm/cmm",
+  "flippedSides": 3,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 12,
+  "state": "pmm/p2",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 13,
+  "state": "pmm/pmg",
+  "flippedSides": 7,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 14,
+  "state": "pmm/pmg",
+  "flippedSides": 14,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmm",
+  "flags": 15,
+  "state": "pmm/cmm",
+  "flippedSides": 6,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 0,
+  "state": "pmg",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 1,
+  "state": "pmg/pmg",
+  "flippedSides": 8,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 4,
+  "state": "pmg/pg",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 5,
+  "state": "pmg/pgg",
+  "flippedSides": 7,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 8,
+  "state": "pmg/pm",
+  "flippedSides": 10,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 9,
+  "state": "pmg/pmg",
+  "flippedSides": 2,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 12,
+  "state": "pmg/p2",
+  "flippedSides": 5,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pmg",
+  "flags": 13,
+  "state": "pmg/pgg",
+  "flippedSides": 13,
+  "sides": 4,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "pgg",
+  "flags": 0,
+  "state": "pgg",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pgg",
+  "flags": 4,
+  "state": "pgg/pg",
+  "flippedSides": 4,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pgg",
+  "flags": 8,
+  "state": "pgg/p2",
+  "flippedSides": 3,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "pgg",
+  "flags": 12,
+  "state": "pgg/pg",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cmm",
+  "flags": 0,
+  "state": "cmm",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cmm",
+  "flags": 3,
+  "state": "cmm/pmm",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "cmm",
+  "flags": 4,
+  "state": "cmm/p2",
+  "flippedSides": 6,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "cmm",
+  "flags": 7,
+  "state": "cmm/pgg",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4",
+  "flags": 0,
+  "state": "p4",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4",
+  "flags": 3,
+  "state": "p4/p4",
+  "flippedSides": 9,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4",
+  "flags": 4,
+  "state": "p4/p2",
+  "flippedSides": 15,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4",
+  "flags": 7,
+  "state": "p4/p4",
+  "flippedSides": 6,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 0,
+  "state": "p4m",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 3,
+  "state": "p4m/p4m",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 4,
+  "state": "p4m/p4",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 7,
+  "state": "p4m/p4g",
+  "flippedSides": 6,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 8,
+  "state": "p4m/cmm",
+  "flippedSides": 3,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 11,
+  "state": "p4m/p4m",
+  "flippedSides": 2,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 12,
+  "state": "p4m/pmm",
+  "flippedSides": 4,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4m",
+  "flags": 15,
+  "state": "p4m/p4g",
+  "flippedSides": 5,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4g",
+  "flags": 0,
+  "state": "p4g",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4g",
+  "flags": 4,
+  "state": "p4g/p4",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p4g",
+  "flags": 8,
+  "state": "p4g/cmm",
+  "flippedSides": 6,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p4g",
+  "flags": 12,
+  "state": "p4g/pgg",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p3",
+  "flags": 0,
+  "state": "p3",
+  "flippedSides": 0,
+  "sides": 4,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p3m1",
+  "flags": 0,
+  "state": "p3m1",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p3m1",
+  "flags": 4,
+  "state": "p3m1/p3",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p31m",
+  "flags": 0,
+  "state": "p31m",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p31m",
+  "flags": 4,
+  "state": "p31m/p3",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p6",
+  "flags": 0,
+  "state": "p6",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p6",
+  "flags": 4,
+  "state": "p6/p3",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p6m",
+  "flags": 0,
+  "state": "p6m",
+  "flippedSides": 0,
+  "sides": 3,
+  "flipsAcrossMirrorSide": false
+ },
+ {
+  "symmetry": "p6m",
+  "flags": 4,
+  "state": "p6m/p6",
+  "flippedSides": 7,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p6m",
+  "flags": 8,
+  "state": "p6m/p3m1",
+  "flippedSides": 1,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ },
+ {
+  "symmetry": "p6m",
+  "flags": 12,
+  "state": "p6m/p31m",
+  "flippedSides": 6,
+  "sides": 3,
+  "flipsAcrossMirrorSide": true
+ }
+]
